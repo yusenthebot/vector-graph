@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/coverage-86%25-brightgreen" alt="Coverage">
   <img src="https://img.shields.io/badge/MCP%20tools-17-blueviolet" alt="17 MCP tools">
   <img src="https://img.shields.io/badge/dependencies-zero%20(core)-orange" alt="Zero deps">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-red" alt="MITNC-1.0 License"></a>
 </p>
 
 <p align="center">
@@ -318,4 +318,4 @@ Test layers: L0 (types) -> L1 (parse) -> L2 (analysis) -> L3 (ROS2) -> L4 (watch
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE).
